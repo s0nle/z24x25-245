@@ -1,5 +1,7 @@
 # A new lower bound: z(24,25;3,3) ≥ 245
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25435139.svg)](https://doi.org/10.5281/zenodo.25435139)
+
 This repository contains a 24×25 matrix of 0s and 1s with 245 ones and no 3×3 all-ones submatrix. It shows that z(24,25;3,3) ≥ 245, improving the previous published lower bound of 243, and also the 244 that follows from public grids (see below). The best known upper bound is 249.
 
 ## Definition
@@ -96,7 +98,7 @@ Son Le, Undergraduate, University of California, Santa Cruz
 
 ## Citation
 
-Son Le (2026). *A new lower bound for the Zarankiewicz number z(24,25;3,3)* (version 1.0.0) [Data set]. DOI to be added.
+Son Le (2026). *A new lower bound for the Zarankiewicz number z(24,25;3,3)* (version 1.0.0) [Data set]. Zenodo. https://doi.org/10.5281/zenodo.25435139
 
 ## Related
 
