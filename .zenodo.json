@@ -10,6 +10,6 @@
   "related_identifiers": [
     {"identifier": "https://github.com/pinetail-a/zarankiewicz", "relation": "references"},
     {"identifier": "https://github.com/jasondavies/zarankiewicz-numbers", "relation": "references"},
-    {"identifier": "10.5281/zenodo.25431369", "relation": "isRelatedTo"}
+    {"identifier": "10.5281/zenodo.25431369", "relation": "references"}
   ]
 }
