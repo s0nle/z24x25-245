@@ -2,7 +2,7 @@
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25435139.svg)](https://doi.org/10.5281/zenodo.25435139)
 
-This repository contains a 24×25 matrix of 0s and 1s with 245 ones and no 3×3 all-ones submatrix. It shows that z(24,25;3,3) ≥ 245, improving the previous published lower bound of 243, and also the 244 that follows from public grids (see below). The best known upper bound is 249.
+This repository contains a 24×25 matrix of 0s and 1s with 245 ones and no 3×3 all-ones submatrix. It shows that z(24,25;3,3) ≥ 245, improving the previous lower bound of 244 (see below). The best known upper bound is 249.
 
 ## Definition
 
@@ -50,6 +50,7 @@ It needs only Python 3. It tests every set of three columns and every set of thr
 
 ## Prior bounds
 
+- **z(24,25;3,3) ≥ 244** is from B. Borsik, [Z24_25_3_3_244.txt](https://github.com/balazsborsik/Zarankiewicz/blob/main/output/K33/graphs/Z24_25_3_3_244.txt), published in November 2025. (Added on 26 December 2026. An earlier version of this page gave 243 as the best published bound. That was wrong.)
 - **243 ≤ z(24,25;3,3) ≤ 249** is from [pinetail-a/zarankiewicz](https://github.com/pinetail-a/zarankiewicz). The 243 is verified in Lean and was built from a cyclic 24×24 square plus a column. The 249 is a computer proof that assumes z(24,24;3,3) = 240.
 - **z(24,24;3,3) = 240** is from Jason Davies, [zarankiewicz-numbers](https://github.com/jasondavies/zarankiewicz-numbers).
 
@@ -61,7 +62,7 @@ A column with 5 ones can be added to this square without creating a 3×3 all-one
 
 ## Why it does not follow from the public grids we had
 
-These tests used every public grid we had collected that is large enough, in both orientations. They are exhaustive apart from the limits stated.
+These tests used every public grid we had collected that is large enough, in both orientations. The grids of B. Borsik were not among them. They are exhaustive apart from the limits stated.
 
 - **One added line:** Davies's square and pinetail-a's square each accept an extra row or column with at most 4 ones, which gives 244.
 - **Deleting lines, then adding at most one:** this never gives more than 244, for grids up to 30×30. This test assumes that at most 9 ones are added after the deletions. For example, deleting a row from pinetail-a's 248-one 25×25 grid gives exactly 244.
